@@ -1,0 +1,11 @@
+{
+  "title": "OAU-HAST",
+  "description": "Create professional websites effortlessly with customizable templates and user-friendly tools, perfect for businesses and individuals looking to establish an online presence.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
